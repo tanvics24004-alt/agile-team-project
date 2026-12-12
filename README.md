@@ -15,7 +15,6 @@ It aims to manage student registration, attendance and examination records.
 2. Student Name 2 - Product Owner
 3. Student Name 3 - Developer
 4. Student Name 4 - UI/UX Designer
-5. Student Name 5 - Tester
 ## Technologies Used
 - HTML
 - CSS
